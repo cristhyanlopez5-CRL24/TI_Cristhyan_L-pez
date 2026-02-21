@@ -1,0 +1,11 @@
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\bin\Debug\Ejercicio4.exe.config
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\bin\Debug\Ejercicio4.exe
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\bin\Debug\Ejercicio4.pdb
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.Form1.resources
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.Properties.Resources.resources
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.csproj.GenerateResource.cache
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.exe
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.pdb
+C:\Users\Owner\Documents\Nueva carpeta\Ejercicio4\Ejercicio4\obj\Debug\Ejercicio4.exe.config
